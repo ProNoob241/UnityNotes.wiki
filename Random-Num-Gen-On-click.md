@@ -1,3 +1,5 @@
+Generate Random numbers, with reference to calling other functions
+
 ```
 using System.Collections;
 using System.Collections.Generic;
