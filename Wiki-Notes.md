@@ -2,9 +2,9 @@ Unity Notes
 
 # Random Numbers:
 
-Random.value 
+Random.value /n
 Generates value between 1.0-0
 
-Random.Range(low, high)
+Random.Range(low, high) /n
 Manual select range from which to pull a number from, whole numbers atm. 
 
